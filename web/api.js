@@ -37,5 +37,6 @@ const Api = (() => {
     listar: (desde, hasta) => pedir(`${URL_API}?${new URLSearchParams({ action: 'listar', desde, hasta })}`),
     reservar: (datos) => enviar({ action: 'reservar', ...datos }),
     cancelar: (datos) => enviar({ action: 'cancelar', ...datos }),
+    configuracion: () => pedir(`${URL_API}?${new URLSearchParams({ action: 'configuracion' })}`),
   };
 })();

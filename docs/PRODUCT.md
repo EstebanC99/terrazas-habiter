@@ -44,6 +44,11 @@ Una app casera de un solo edificio: se entra por el link y se usa, sin crear usu
 - No se puede cancelar turnos de fechas pasadas. Un turno de hoy se puede cancelar el mismo día.
 - Cada cancelación queda registrada con la fecha y el momento en que se hizo. El turno cancelado vuelve a estar libre.
 
+### Aviso al grupo
+
+- Después de reservar o cancelar, la app ofrece abrir WhatsApp con el mensaje ya escrito. El vecino elige el grupo a mano (WhatsApp no permite abrir un grupo por nombre con texto cargado) y la app le dice cuál.
+- El nombre del grupo se configura en las propiedades del script de Apps Script. No se usan ni se publican links de invitación.
+
 ### Restricciones técnicas
 
 - No se crean usuarios.

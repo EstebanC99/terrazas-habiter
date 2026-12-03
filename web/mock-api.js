@@ -1,6 +1,6 @@
 // API simulada para desarrollo y pruebas locales.
 // Guarda las reservas en localStorage. PIN de admin de prueba: 1234.
-// Para probar estados: ?falla=listar | reservar | cancelar y ?demora=2000
+// Para probar estados: ?falla=listar | reservar | cancelar | configuracion y ?demora=2000
 const MockApi = (() => {
   const CLAVE = 'terraza.mock';
   const PIN = '1234';
@@ -62,6 +62,10 @@ const MockApi = (() => {
   const error = (codigo) => ({ ok: false, error: codigo });
 
   return {
+    configuracion() {
+      return responder('configuracion', () => ok({ grupoWhatsapp: 'Habitantes del Habiter 4' }));
+    },
+
     listar(desde, hasta) {
       return responder('listar', () => ok(leer()
         .filter((r) => !r.canceladoEl && r.fecha >= desde && r.fecha <= hasta)
