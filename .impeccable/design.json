@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T14:27:45.863Z",
+  "title": "Design System: Terrazas Habiter",
+  "extensions": {
+    "colorMeta": {
+      "fondo": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 0)",
+          "oklch(26.0% 0.000 0)",
+          "oklch(37.0% 0.000 0)",
+          "oklch(49.0% 0.000 0)",
+          "oklch(61.0% 0.000 0)",
+          "oklch(72.0% 0.000 0)",
+          "oklch(84.0% 0.000 0)",
+          "oklch(95.0% 0.000 0)"
+        ]
+      },
+      "texto": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#111827",
+        "oklch": "oklch(21.0% 0.032 264.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.010 264.7)",
+          "oklch(26.0% 0.016 264.7)",
+          "oklch(37.0% 0.022 264.7)",
+          "oklch(49.0% 0.029 264.7)",
+          "oklch(61.0% 0.029 264.7)",
+          "oklch(72.0% 0.023 264.7)",
+          "oklch(84.0% 0.016 264.7)",
+          "oklch(95.0% 0.010 264.7)"
+        ]
+      },
+      "texto-suave": {
+        "role": "neutral",
+        "displayName": "Gris de apoyo",
+        "canonical": "#4b5563",
+        "oklch": "oklch(44.6% 0.026 256.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.008 256.8)",
+          "oklch(26.0% 0.013 256.8)",
+          "oklch(37.0% 0.018 256.8)",
+          "oklch(49.0% 0.024 256.8)",
+          "oklch(61.0% 0.024 256.8)",
+          "oklch(72.0% 0.019 256.8)",
+          "oklch(84.0% 0.013 256.8)",
+          "oklch(95.0% 0.008 256.8)"
+        ]
+      },
+      "linea": {
+        "role": "neutral",
+        "displayName": "Línea",
+        "canonical": "#e5e7eb",
+        "oklch": "oklch(92.8% 0.006 264.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 264.5)",
+          "oklch(26.0% 0.003 264.5)",
+          "oklch(37.0% 0.004 264.5)",
+          "oklch(49.0% 0.005 264.5)",
+          "oklch(61.0% 0.005 264.5)",
+          "oklch(72.0% 0.004 264.5)",
+          "oklch(84.0% 0.003 264.5)",
+          "oklch(95.0% 0.002 264.5)"
+        ]
+      },
+      "borde": {
+        "role": "neutral",
+        "displayName": "Borde de control",
+        "canonical": "#6b7280",
+        "oklch": "oklch(55.1% 0.023 264.4)",
+        "tonalRamp": [
+          "oklch(15.0% 0.007 264.4)",
+          "oklch(26.0% 0.012 264.4)",
+          "oklch(37.0% 0.016 264.4)",
+          "oklch(49.0% 0.021 264.4)",
+          "oklch(61.0% 0.021 264.4)",
+          "oklch(72.0% 0.017 264.4)",
+          "oklch(84.0% 0.012 264.4)",
+          "oklch(95.0% 0.007 264.4)"
+        ]
+      },
+      "azul": {
+        "role": "primary",
+        "displayName": "Azul de acción",
+        "canonical": "#2563eb",
+        "oklch": "oklch(54.6% 0.215 262.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.069 262.9)",
+          "oklch(26.0% 0.109 262.9)",
+          "oklch(37.0% 0.149 262.9)",
+          "oklch(49.0% 0.193 262.9)",
+          "oklch(61.0% 0.193 262.9)",
+          "oklch(72.0% 0.153 262.9)",
+          "oklch(84.0% 0.109 262.9)",
+          "oklch(95.0% 0.069 262.9)"
+        ]
+      },
+      "azul-fuerte": {
+        "role": "primary",
+        "displayName": "Azul apretado",
+        "canonical": "#1d4ed8",
+        "oklch": "oklch(48.8% 0.217 264.4)",
+        "tonalRamp": [
+          "oklch(15.0% 0.069 264.4)",
+          "oklch(26.0% 0.110 264.4)",
+          "oklch(37.0% 0.151 264.4)",
+          "oklch(49.0% 0.195 264.4)",
+          "oklch(61.0% 0.195 264.4)",
+          "oklch(72.0% 0.154 264.4)",
+          "oklch(84.0% 0.110 264.4)",
+          "oklch(95.0% 0.069 264.4)"
+        ]
+      },
+      "azul-tinte": {
+        "role": "primary",
+        "displayName": "Azul de fondo",
+        "canonical": "#eff5ff",
+        "oklch": "oklch(96.9% 0.015 260.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.019 260.7)",
+          "oklch(26.0% 0.030 260.7)",
+          "oklch(37.0% 0.041 260.7)",
+          "oklch(49.0% 0.053 260.7)",
+          "oklch(61.0% 0.053 260.7)",
+          "oklch(72.0% 0.042 260.7)",
+          "oklch(84.0% 0.030 260.7)",
+          "oklch(95.0% 0.019 260.7)"
+        ]
+      },
+      "rojo": {
+        "role": "secondary",
+        "displayName": "Rojo de cancelación",
+        "canonical": "#b91c1c",
+        "oklch": "oklch(50.5% 0.190 27.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.061 27.5)",
+          "oklch(26.0% 0.097 27.5)",
+          "oklch(37.0% 0.132 27.5)",
+          "oklch(49.0% 0.171 27.5)",
+          "oklch(61.0% 0.171 27.5)",
+          "oklch(72.0% 0.135 27.5)",
+          "oklch(84.0% 0.097 27.5)",
+          "oklch(95.0% 0.061 27.5)"
+        ]
+      },
+      "rojo-fuerte": {
+        "role": "secondary",
+        "displayName": "Rojo de error",
+        "canonical": "#991b1b",
+        "oklch": "oklch(44.4% 0.161 26.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.052 26.9)",
+          "oklch(26.0% 0.082 26.9)",
+          "oklch(37.0% 0.112 26.9)",
+          "oklch(49.0% 0.145 26.9)",
+          "oklch(61.0% 0.145 26.9)",
+          "oklch(72.0% 0.115 26.9)",
+          "oklch(84.0% 0.082 26.9)",
+          "oklch(95.0% 0.052 26.9)"
+        ]
+      },
+      "rojo-tinte": {
+        "role": "secondary",
+        "displayName": "Rojo de fondo",
+        "canonical": "#fef2f2",
+        "oklch": "oklch(97.1% 0.013 17.4)",
+        "tonalRamp": [
+          "oklch(15.0% 0.017 17.4)",
+          "oklch(26.0% 0.026 17.4)",
+          "oklch(37.0% 0.036 17.4)",
+          "oklch(49.0% 0.047 17.4)",
+          "oklch(61.0% 0.047 17.4)",
+          "oklch(72.0% 0.037 17.4)",
+          "oklch(84.0% 0.026 17.4)",
+          "oklch(95.0% 0.017 17.4)"
+        ]
+      },
+      "gris-tinte": {
+        "role": "neutral",
+        "displayName": "Gris de fondo",
+        "canonical": "#f3f4f6",
+        "oklch": "oklch(96.7% 0.003 264.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.001 0)",
+          "oklch(26.0% 0.001 264.5)",
+          "oklch(37.0% 0.002 264.5)",
+          "oklch(49.0% 0.003 264.5)",
+          "oklch(61.0% 0.003 264.5)",
+          "oklch(72.0% 0.002 264.5)",
+          "oklch(84.0% 0.001 264.5)",
+          "oklch(95.0% 0.001 0)"
+        ]
+      },
+      "gris-raya": {
+        "role": "neutral",
+        "displayName": "Raya sin confirmar",
+        "canonical": "#9ca3af",
+        "oklch": "oklch(71.4% 0.019 261.3)",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 261.3)",
+          "oklch(26.0% 0.010 261.3)",
+          "oklch(37.0% 0.013 261.3)",
+          "oklch(49.0% 0.017 261.3)",
+          "oklch(61.0% 0.017 261.3)",
+          "oklch(72.0% 0.014 261.3)",
+          "oklch(84.0% 0.010 261.3)",
+          "oklch(95.0% 0.006 261.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Fecha elegida y título del panel."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nombre de la app."
+      },
+      "title-month": {
+        "displayName": "Title month",
+        "purpose": "Mes y año sobre la grilla."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto base, números, campos y opciones."
+      },
+      "body-secondary": {
+        "displayName": "Body secondary",
+        "purpose": "Detalle del turno, ayuda y casilla."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Todos los botones."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rótulos y mensajes de error."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Referencia, estado del mes y etiqueta de prueba."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "boton-fondo",
+        "value": "background-color 120ms",
+        "purpose": "Hover de los botones."
+      },
+      {
+        "name": "panel-subir",
+        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrada del panel desde 48px más abajo."
+      },
+      {
+        "name": "esqueleto-latido",
+        "value": "1.2s ease-in-out infinite alternate",
+        "purpose": "Carga de las acciones del turno."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "ancho",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Reservar, confirmar, reintentar y avisar.",
+      "html": "<button class=\"ds-btn-primary\">Reservar</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid transparent; border-radius: var(--radio, 12px); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1.125rem; font-weight: 600; cursor: pointer; transition: background-color 120ms; } .ds-btn-primary:disabled { opacity: 0.45; cursor: default; } .ds-btn-primary:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; } .ds-btn-primary { background: var(--azul, #2563eb); color: #fff; } .ds-btn-primary:hover:not(:disabled) { background: var(--azul-fuerte, #1d4ed8); }"
+    },
+    {
+      "name": "Botón secundario",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Hoy, Cancelar en la fila, volver y cerrar.",
+      "html": "<button class=\"ds-btn-secondary\">Cancelar</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid transparent; border-radius: var(--radio, 12px); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1.125rem; font-weight: 600; cursor: pointer; transition: background-color 120ms; } .ds-btn-secondary:disabled { opacity: 0.45; cursor: default; } .ds-btn-secondary:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; } .ds-btn-secondary { background: none; color: var(--texto, #111827); border-color: var(--borde, #6b7280); } .ds-btn-secondary:hover:not(:disabled) { background: var(--gris-tinte, #f3f4f6); }"
+    },
+    {
+      "name": "Botón de cancelación",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Solo confirma una cancelación.",
+      "html": "<button class=\"ds-btn-danger\">Cancelar reserva</button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid transparent; border-radius: var(--radio, 12px); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1.125rem; font-weight: 600; cursor: pointer; transition: background-color 120ms; } .ds-btn-danger:disabled { opacity: 0.45; cursor: default; } .ds-btn-danger:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; } .ds-btn-danger { background: var(--rojo, #b91c1c); color: #fff; } .ds-btn-danger:hover:not(:disabled) { background: var(--rojo-fuerte, #991b1b); }"
+    },
+    {
+      "name": "Cabecera del mes",
+      "kind": "nav",
+      "refersTo": "button-icon",
+      "description": "Mes, Hoy y flechas.",
+      "html": "<div class=\"ds-mes\"><h2>Diciembre 2026</h2><button class=\"ds-hoy\">Hoy</button><button class=\"ds-flecha\" aria-label=\"Mes anterior\" disabled><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button><button class=\"ds-flecha\" aria-label=\"Mes siguiente\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 5 7 7-7 7\"/></svg></button></div>",
+      "css": ".ds-ico { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-mes { display: flex; align-items: center; gap: 4px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--texto, #111827); } .ds-mes h2 { flex: 1; margin: 0; font-size: 1.1875rem; letter-spacing: -0.01em; } .ds-mes button { min-height: 48px; background: none; border: 1px solid transparent; color: inherit; font: inherit; font-size: 1.125rem; font-weight: 600; cursor: pointer; } .ds-hoy { padding: 0 12px; border-radius: 12px; border-color: var(--borde, #6b7280) !important; } .ds-flecha { display: grid; place-items: center; width: 48px; padding: 0; border-radius: 50%; } .ds-mes button:hover:not(:disabled) { background: var(--gris-tinte, #f3f4f6); } .ds-mes button:disabled { opacity: 0.45; cursor: default; } .ds-mes button:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Día del calendario",
+      "kind": "custom",
+      "refersTo": "day-number-selected",
+      "description": "Hoy, elegido y marcas de turnos ocupados.",
+      "html": "<div class=\"ds-dias\"><button class=\"ds-dia ds-hoy-dia\"><span>3</span><i></i></button><button class=\"ds-dia ds-elegido\"><span>4</span><i></i></button><button class=\"ds-dia\"><span>5</span><i><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8\"/></svg></i></button></div>",
+      "css": ".ds-ico { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-dias { display: grid; grid-template-columns: repeat(3, 52px); } .ds-dia { display: flex; flex-direction: column; align-items: center; gap: 1px; height: 56px; padding: 3px 0 0; border: 0; border-top: 1px solid var(--linea, #e5e7eb); background: none; color: var(--texto, #111827); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1.125rem; cursor: pointer; } .ds-dia span { display: grid; place-items: center; width: 32px; height: 32px; border: 2px solid transparent; border-radius: 50%; } .ds-dia:hover span { background: var(--gris-tinte, #f3f4f6); } .ds-dia i { height: 15px; } .ds-dia i .ds-ico { width: 15px; height: 15px; stroke-width: 2.4; } .ds-hoy-dia span { border-color: var(--azul, #2563eb); color: var(--azul-fuerte, #1d4ed8); font-weight: 700; } .ds-elegido { background: var(--azul-tinte, #eff5ff); } .ds-elegido span, .ds-elegido:hover span { background: var(--azul, #2563eb); border-color: var(--azul, #2563eb); color: #fff; font-weight: 700; } .ds-dia:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: -3px; }"
+    },
+    {
+      "name": "Fila de turno",
+      "kind": "custom",
+      "refersTo": "button-primary",
+      "description": "Un turno del día, su estado en palabras y una acción.",
+      "html": "<div class=\"ds-turno\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8\"/></svg><div><h3>Mediodía</h3><p>Libre</p></div><button>Reservar</button></div>",
+      "css": ".ds-ico { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; } .ds-turno { display: flex; align-items: center; gap: 12px; min-height: 80px; padding: 12px 0; border-bottom: 1px solid var(--linea, #e5e7eb); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--texto, #111827); } .ds-turno > .ds-ico { width: 28px; height: 28px; } .ds-turno div { flex: 1; } .ds-turno h3 { margin: 0; font-size: 1.125rem; } .ds-turno p { margin: 0; font-size: 1rem; color: var(--texto-suave, #4b5563); } .ds-turno button { min-width: 112px; min-height: 48px; border: 0; border-radius: 12px; background: var(--azul, #2563eb); color: #fff; font: inherit; font-size: 1.125rem; font-weight: 600; cursor: pointer; } .ds-turno button:hover { background: var(--azul-fuerte, #1d4ed8); } .ds-turno button:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Opciones de departamento",
+      "kind": "chip",
+      "refersTo": "option-selected",
+      "description": "Elección única de piso o departamento.",
+      "html": "<div class=\"ds-opciones\"><label><input type=\"radio\" name=\"d\" checked><span>A</span></label><label><input type=\"radio\" name=\"d\"><span>B</span></label><label><input type=\"radio\" name=\"d\"><span>C</span></label><label><input type=\"radio\" name=\"d\"><span>D</span></label></div>",
+      "css": ".ds-opciones { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 5px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--texto, #111827); } .ds-opciones label { position: relative; } .ds-opciones input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; } .ds-opciones span { display: grid; place-items: center; height: 48px; border: 1px solid var(--borde, #6b7280); border-radius: 10px; font-size: 1.125rem; pointer-events: none; } .ds-opciones input:checked + span { background: var(--azul, #2563eb); border-color: var(--azul, #2563eb); color: #fff; font-weight: 700; } .ds-opciones input:focus-visible + span { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Rótulo arriba y campo alto.",
+      "html": "<label class=\"ds-campo\">Nombre<input></label>",
+      "css": ".ds-campo { display: grid; gap: 6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1rem; font-weight: 600; color: var(--texto, #111827); } .ds-campo input { width: 100%; height: 52px; padding: 0 12px; border: 1px solid var(--borde, #6b7280); border-radius: 10px; background: #fff; color: inherit; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1.125rem; } .ds-campo input[aria-invalid=\"true\"] { border-color: var(--rojo, #b91c1c); } .ds-campo input:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; }"
+    },
+    {
+      "name": "Mensaje de error",
+      "kind": "custom",
+      "refersTo": "error-message",
+      "description": "Nombra qué pasó o qué falta.",
+      "html": "<p class=\"ds-error\" role=\"alert\">Falta completar tu apellido.</p>",
+      "css": ".ds-error { margin: 0; padding: 12px; border-radius: 10px; background: var(--rojo-tinte, #fef2f2); color: var(--rojo-fuerte, #991b1b); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 1rem; font-weight: 600; }"
+    },
+    {
+      "name": "Panel de confirmación",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "Hoja inferior en el celular; diálogo centrado desde 760px.",
+      "html": "<div class=\"ds-panel\"><h2>¡Listo, quedó reservado!</h2><p>Jueves 3 de diciembre al mediodía</p><button class=\"ds-ok\">Avisar por WhatsApp</button><button>Cerrar</button></div>",
+      "css": ".ds-panel { display: grid; gap: 14px; max-width: 480px; padding: 16px 16px 20px; border-radius: 16px 16px 0 0; background: var(--fondo, #fff); color: var(--texto, #111827); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; } .ds-panel h2 { margin: 0; font-size: 1.3125rem; line-height: 1.25; letter-spacing: -0.01em; } .ds-panel p { margin: 0; font-size: 1.125rem; color: var(--texto-suave, #4b5563); } .ds-panel button { min-height: 48px; border: 1px solid var(--borde, #6b7280); border-radius: 12px; background: none; color: inherit; font: inherit; font-size: 1.125rem; font-weight: 600; cursor: pointer; } .ds-panel .ds-ok { border-color: transparent; background: var(--azul, #2563eb); color: #fff; } .ds-panel button:hover { background: var(--gris-tinte, #f3f4f6); } .ds-panel .ds-ok:hover { background: var(--azul-fuerte, #1d4ed8); } .ds-panel button:focus-visible { outline: 3px solid var(--azul, #2563eb); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El calendario que ya sabés usar",
+    "overview": "El sistema sigue el estándar de la categoría, con Google Calendar como referencia de terminación. Un mes en grilla, flechas, \"Hoy\", el día elegido y sus dos turnos. Nada que haya que aprender: el público es de todas las edades y entra desde el celular por un link de WhatsApp.\n\nLa pantalla es blanca, plana y con aire. La estructura la dan líneas finas y el tamaño del texto, no cajas ni sombras. El texto base es grande (1.125rem) y todo lo que se toca mide al menos 48px de alto en botones, opciones y casillas. El azul señala qué se puede hacer y dónde estás parado; el rojo queda para cancelar y para los errores.\n\nLa interfaz dice lo que sabe y nada más. Mientras no hay respuesta del backend, el mes muestra una raya en cada día y una frase que lo explica, para que nunca se lea como libre.",
+    "keyCharacteristics": [
+      "Calendario convencional, sin controles inventados.",
+      "Blanco plano con divisores de 1px.",
+      "Un solo acento azul; rojo reservado.",
+      "Tipografía del sistema, grande, con cifras tabulares.",
+      "Objetivos táctiles de 48px.",
+      "Sol y luna como marcas de turno.",
+      "Solo tema claro."
+    ],
+    "rules": [
+      {
+        "name": "The Blue Means Action Rule",
+        "body": "El azul se usa solo para acciones, hoy, selección y foco. No decora.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Is Earned Rule",
+        "body": "El rojo aparece solo para cancelar y para errores. El botón \"Cancelar\" de la fila de un turno es secundario; el rojo recién aparece en el panel, sobre la confirmación.",
+        "section": "colors"
+      },
+      {
+        "name": "The Nothing Under 14 Rule",
+        "body": "Ningún texto baja de 0.875rem, y ese tamaño es solo para apoyo.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Todo se escribe en tipo oración. A las fechas se les pone mayúscula solo en la primera letra, y piso y departamento se unen con espacios duros para que no se corten.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Para separar cosas se usa una línea o un tinte. La profundidad queda para el panel y su velo.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do mantener los dos turnos del día elegido a la vista, debajo del mes o al lado en pantallas anchas.",
+      "Do dar a cada control tocable al menos 48px de alto.",
+      "Do decir el estado con palabras, además de color o ícono.",
+      "Do reservar el azul para acciones, hoy, selección y foco.",
+      "Do usar el sol para mediodía y la luna para noche, siempre en ese orden.",
+      "Do separar con líneas de 1px y espacio.",
+      "Do escribir los textos en español rioplatense, con tono de vecinos.",
+      "Do apagar el movimiento cuando se pide reducirlo."
+    ],
+    "donts": [
+      "Don't mostrar un turno o un mes como libre sin respuesta confirmada del backend.",
+      "Don't usar rojo fuera de cancelaciones y errores.",
+      "Don't mostrar a otros vecinos más que piso y departamento de un turno ocupado.",
+      "Don't agregar sombras, tarjetas ni un segundo color de acento para jerarquizar.",
+      "Don't sumar tipografías web, librerías de íconos ni otras dependencias en tiempo de ejecución.",
+      "Don't reemplazar controles estándar por gestos o vistas que haya que descubrir."
+    ]
+  }
+}

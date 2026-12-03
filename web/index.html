@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Terrazas Habiter · Reservas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232563eb'/%3E%3Ccircle cx='16' cy='16' r='7' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="i-mediodia" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4.5"/>
+      <path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/>
+    </symbol>
+    <symbol id="i-noche" viewBox="0 0 24 24">
+      <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>
+    </symbol>
+    <symbol id="i-anterior" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-siguiente" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="barra">
+    <h1>Terrazas Habiter</h1>
+    <p id="aviso-prueba" class="prueba" hidden>Datos de prueba</p>
+  </header>
+
+  <main class="pagina">
+    <section class="calendario" aria-labelledby="titulo-mes">
+      <div class="mes">
+        <h2 id="titulo-mes" aria-live="polite"></h2>
+        <button type="button" id="ir-hoy" class="boton secundario">Hoy</button>
+        <button type="button" id="mes-anterior" class="boton icono" aria-label="Mes anterior"><svg class="ico"><use href="#i-anterior"/></svg></button>
+        <button type="button" id="mes-siguiente" class="boton icono" aria-label="Mes siguiente"><svg class="ico"><use href="#i-siguiente"/></svg></button>
+      </div>
+      <div class="semana" aria-hidden="true"><span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span></div>
+      <div id="grilla" class="grilla"></div>
+      <p id="referencia" class="referencia">
+        <span><svg class="ico marca"><use href="#i-mediodia"/></svg>Mediodía ocupado</span>
+        <span><svg class="ico marca"><use href="#i-noche"/></svg>Noche ocupada</span>
+      </p>
+      <p id="estado-mes" class="referencia" hidden></p>
+    </section>
+
+    <section class="dia" aria-labelledby="titulo-dia">
+      <h2 id="titulo-dia" tabindex="-1"></h2>
+      <div id="error-carga" class="error-carga" role="alert" hidden>
+        <p>No pudimos consultar las reservas. Revisá tu conexión.</p>
+        <button type="button" id="reintentar" class="boton primario">Reintentar</button>
+      </div>
+      <ul id="turnos" class="turnos" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <dialog id="panel" aria-labelledby="panel-titulo">
+    <div class="panel-cabeza">
+      <h2 id="panel-titulo" tabindex="-1"></h2>
+      <button type="button" class="boton icono" data-cerrar aria-label="Cerrar"><svg class="ico"><use href="#i-cerrar"/></svg></button>
+    </div>
+    <p id="panel-detalle" class="detalle"></p>
+
+    <form id="form-reservar" novalidate>
+      <fieldset>
+        <legend>Piso</legend>
+        <div class="opciones" id="opciones-piso"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Departamento</legend>
+        <div class="opciones" id="opciones-depto"></div>
+      </fieldset>
+      <label class="campo">Nombre
+        <input name="nombre" autocomplete="given-name" autocapitalize="words" maxlength="40" required>
+      </label>
+      <label class="campo">Apellido
+        <input name="apellido" autocomplete="family-name" autocapitalize="words" maxlength="40" required>
+      </label>
+      <label class="campo">Teléfono (opcional)
+        <input name="telefono" type="tel" autocomplete="tel" maxlength="30">
+      </label>
+      <button type="button" id="olvidar" class="boton enlace" hidden>Borrar mis datos guardados</button>
+      <div class="pie">
+        <p class="error" role="alert" hidden></p>
+        <label class="casilla"><input type="checkbox" name="recordar" checked> Recordar mis datos en este celular</label>
+        <button type="submit" class="boton primario ancho">Confirmar reserva</button>
+      </div>
+    </form>
+
+    <form id="form-cancelar" novalidate>
+      <div id="datos-vecino">
+        <p class="ayuda">Escribí el nombre y apellido de quien hizo la reserva.</p>
+        <label class="campo">Nombre
+          <input name="nombre" autocomplete="given-name" autocapitalize="words" maxlength="40">
+        </label>
+        <label class="campo">Apellido
+          <input name="apellido" autocomplete="family-name" autocapitalize="words" maxlength="40">
+        </label>
+      </div>
+      <div id="datos-admin" hidden>
+        <label class="campo">PIN del administrador
+          <input name="pin" type="password" autocomplete="off" maxlength="60">
+        </label>
+      </div>
+      <button type="button" id="modo-admin" class="boton enlace"></button>
+      <p class="error" role="alert" hidden></p>
+      <button type="submit" class="boton peligro ancho">Cancelar reserva</button>
+      <button type="button" class="boton secundario ancho" data-cerrar>Volver sin cancelar</button>
+    </form>
+
+    <div id="listo">
+      <a id="whatsapp" class="boton primario ancho" target="_blank" rel="noopener">Avisar por WhatsApp</a>
+      <button type="button" class="boton secundario ancho" data-cerrar>Cerrar</button>
+    </div>
+  </dialog>
+
+  <noscript><p class="pagina">Para reservar la terraza necesitás tener JavaScript activado.</p></noscript>
+
+  <script src="mock-api.js"></script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
