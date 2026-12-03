@@ -8,4 +8,6 @@ App web mobile-first para que los vecinos del edificio reserven la terraza por f
 - **apps-script/**: backend en Google Apps Script, publicado como aplicación web. Lee y escribe las reservas en una Google Sheet.
 - **tests/**: tests en Node de la lógica pura del backend.
 
-Más detalle en [CLAUDE.md](CLAUDE.md).
+## Documentación
+
+Toda la documentación del proyecto está en [docs/](docs/README.md): producto, diseño, arquitectura, API, datos y despliegue.
