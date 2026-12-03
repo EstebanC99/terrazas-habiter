@@ -78,6 +78,15 @@
     dibujar();
   }
 
+  // El nombre del grupo es un extra: nadie lo espera y, si no llega, queda el texto genérico del HTML.
+  async function cargarGrupo() {
+    try {
+      const respuesta = await Api.configuracion();
+      const grupo = respuesta.ok && respuesta.data.grupoWhatsapp;
+      if (grupo) Object.assign($('#grupo-whatsapp'), { textContent: grupo, translate: false });
+    } catch (e) { /* sin respuesta */ }
+  }
+
   function irA(fecha) {
     const mes = fecha.slice(0, 7);
     const cambiaMes = mes !== estado.mes;
@@ -461,4 +470,5 @@
 
   $('#aviso-prueba').hidden = !Api.esDePrueba;
   irA(estado.hoy);
+  cargarGrupo();
 })();

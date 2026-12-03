@@ -15,7 +15,7 @@ web/ (GitHub Pages)  ──HTTP──▶  apps-script/ (Google Apps Script)  ─
   - `mock-api.js` simula el backend para desarrollo y pruebas locales.
 - `apps-script/`: backend en Google Apps Script, desplegado con `clasp`.
   - `logic.js`: funciones puras (validaciones, detección de conflictos). Sin APIs de Google.
-  - `sheet.js`: adaptador fino; único archivo que usa `SpreadsheetApp`.
+  - `sheet.js`: adaptador fino; único archivo que usa `SpreadsheetApp`. Convierte filas en reservas y maneja el bloqueo de escritura.
   - `main.js`: `doGet` / `doPost`, enruta hacia `logic` usando `sheet`.
 - `tests/`: tests en Node (Vitest) de `apps-script/logic.js`.
 - `docs/`: documentación del proyecto.
@@ -28,4 +28,4 @@ if (typeof module !== 'undefined') module.exports = { ... };
 
 ## Estado actual
 
-El frontend funciona contra `mock-api.js`. El backend (`apps-script/`) y sus tests todavía no están implementados.
+El backend (`apps-script/`) está implementado, desplegado y probado contra la planilla real desde la web en local; `logic.js` tiene tests. En local el frontend usa `mock-api.js` salvo que se abra con `?api=real`.

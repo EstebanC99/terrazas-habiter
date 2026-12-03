@@ -317,6 +317,7 @@ fieldset[aria-invalid="true"] span { border-color: var(--rojo); }
 .casilla { display: flex; align-items: center; gap: 12px; min-height: 48px; font-size: 1rem; cursor: pointer; }
 .casilla input { width: 24px; height: 24px; flex: none; }
 .ayuda { font-size: 1rem; }
+#ayuda-whatsapp { overflow-wrap: anywhere; }
 
 .error {
   padding: 12px;

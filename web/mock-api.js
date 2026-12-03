@@ -1,6 +1,6 @@
 // API simulada para desarrollo y pruebas locales.
 // Guarda las reservas en localStorage. PIN de admin de prueba: 1234.
-// Para probar estados: ?falla=listar | reservar | cancelar y ?demora=2000
+// Para probar estados: ?falla=listar | reservar | cancelar | configuracion y ?demora=2000
 const MockApi = (() => {
   const CLAVE = 'terraza.mock';
   const PIN = '1234';
@@ -10,6 +10,9 @@ const MockApi = (() => {
   const normalizar = (texto) =>
     String(texto || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
       .replace(/[\s'\u2018\u2019\u02bc\-\u2010-\u2015]/g, '').toLowerCase();
+
+  // El largo se mide sin los espacios de los extremos. Misma regla que apps-script/logic.js.
+  const entra = (texto, largo) => String(texto || '').trim().length <= largo;
 
   function sumarDias(fecha, dias) {
     const d = new Date(fecha + 'T12:00:00Z');
@@ -59,6 +62,10 @@ const MockApi = (() => {
   const error = (codigo) => ({ ok: false, error: codigo });
 
   return {
+    configuracion() {
+      return responder('configuracion', () => ok({ grupoWhatsapp: 'Habitantes del Habiter 4' }));
+    },
+
     listar(desde, hasta) {
       return responder('listar', () => ok(leer()
         .filter((r) => !r.canceladoEl && r.fecha >= desde && r.fecha <= hasta)
@@ -68,7 +75,8 @@ const MockApi = (() => {
     reservar({ fecha, turno, piso, depto, nombre, apellido, telefono }) {
       return responder('reservar', () => {
         if (!['mediodia', 'noche'].includes(turno) || !(piso >= 1 && piso <= 7) ||
-            !['A', 'B', 'C', 'D'].includes(depto) || !normalizar(nombre) || !normalizar(apellido)) {
+            !['A', 'B', 'C', 'D'].includes(depto) || !normalizar(nombre) || !normalizar(apellido) ||
+            !entra(nombre, 40) || !entra(apellido, 40) || !entra(telefono, 30)) {
           return error('datos_invalidos');
         }
         if (fecha < hoy()) return error('fecha_pasada');
