@@ -3,6 +3,9 @@
 
 const TURNOS = ['mediodia', 'noche'];
 const DEPTOS = ['A', 'B', 'C', 'D'];
+// Los mismos límites que el maxlength de web/index.html.
+const LARGO_NOMBRE = 40;
+const LARGO_TELEFONO = 30;
 
 const respuestaOk = (data) => ({ ok: true, data });
 const respuestaError = (codigo) => ({ ok: false, error: codigo });
@@ -36,6 +39,8 @@ const normalizar = (texto) =>
     .replace(/[\s'\u2018\u2019\u02bc\-\u2010-\u2015]/g, '').toLowerCase();
 
 const esNombre = (valor) => typeof valor === 'string' && normalizar(valor) !== '';
+// El largo se mide sin los espacios de los extremos, que no se guardan.
+const entra = (texto, largo) => texto.trim().length <= largo;
 
 const estaActiva = (reserva) => !reserva.fechaCancelacion;
 
@@ -51,7 +56,8 @@ function reservar(reservas, pedido, { ahora, id }) {
   const { fecha, turno, piso, depto, nombre, apellido } = pedido;
   const telefono = pedido.telefono ?? '';
   if (!esFecha(fecha) || !TURNOS.includes(turno) || !esPiso(piso) || !DEPTOS.includes(depto) ||
-      !esNombre(nombre) || !esNombre(apellido) || typeof telefono !== 'string') {
+      !esNombre(nombre) || !esNombre(apellido) || typeof telefono !== 'string' ||
+      !entra(nombre, LARGO_NOMBRE) || !entra(apellido, LARGO_NOMBRE) || !entra(telefono, LARGO_TELEFONO)) {
     return rechazo('datos_invalidos');
   }
   const momento = momentoEnBuenosAires(ahora);

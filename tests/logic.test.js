@@ -80,8 +80,22 @@ describe('reservar', () => {
     ['nombre que no es texto', { nombre: 123 }],
     ['apellido ausente', { apellido: undefined }],
     ['teléfono que no es texto', { telefono: { a: 1 } }],
+    ['nombre de 41 caracteres', { nombre: 'a'.repeat(41) }],
+    ['apellido de 41 caracteres', { apellido: 'a'.repeat(41) }],
+    ['teléfono de 31 caracteres', { telefono: '1'.repeat(31) }],
   ])('rechaza datos inválidos: %s', (_, cambios) => {
     expect(reservar([], pedido(cambios), contexto)).toEqual(rechazo('datos_invalidos'));
+  });
+
+  it('acepta nombre y apellido de 40 caracteres, sin contar los espacios de los extremos', () => {
+    const largo = 'a'.repeat(40);
+    const { nueva } = reservar([], pedido({ nombre: ` ${largo} `, apellido: largo }), contexto);
+    expect(nueva).toMatchObject({ nombre: largo, apellido: largo });
+  });
+
+  it('acepta un teléfono de 30 caracteres, sin contar los espacios de los extremos', () => {
+    const largo = '1'.repeat(30);
+    expect(reservar([], pedido({ telefono: ` ${largo} ` }), contexto).nueva.telefono).toBe(largo);
   });
 
   it('acepta el piso como texto y lo guarda como número', () => {

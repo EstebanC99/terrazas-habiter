@@ -31,7 +31,7 @@ Si una cancelación tiene varios problemas, se informa en este orden: `no_existe
 
 - `piso` va de `1` a `7` y `depto` de `"A"` a `"D"`.
 - `fecha`, `desde` y `hasta` son fechas reales en formato `YYYY-MM-DD`.
-- `nombre` y `apellido` son obligatorios y tienen que tener algo más que espacios, apóstrofos o guiones. `telefono` es texto opcional. A los tres se les recortan los espacios de los extremos.
+- `nombre` y `apellido` son obligatorios y tienen que tener algo más que espacios, apóstrofos o guiones. `telefono` es texto opcional. A los tres se les recortan los espacios de los extremos. Ya recortados, `nombre` y `apellido` admiten hasta 40 caracteres cada uno y `telefono` hasta 30.
 - Una sola reserva activa por combinación de fecha y turno.
 - No se puede reservar ni cancelar fechas pasadas; hoy y las futuras sí. Se compara por día, no por hora del turno.
 - "Hoy" se calcula en el backend con la hora de Buenos Aires.
