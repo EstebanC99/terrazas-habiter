@@ -47,7 +47,7 @@ Un script vinculado es el que se abre desde la planilla con **Extensiones → Ap
 
 ### 4. Probar
 
-1. Abrir en el navegador `<URL_API>?action=listar&desde=2026-01-01&hasta=2026-12-31`: tiene que responder `{"ok":true,"data":[]}` (o las reservas cargadas).
+1. Abrir en el navegador `<URL_API>`, sin nada después de `/exec`: tiene que responder `{"ok":false,"error":"datos_invalidos"}`. Si responde otra cosa, la URL todavía no está ejecutando este código (falta publicar la versión nueva, quedó un archivo viejo en el proyecto o la URL es de otro proyecto).
 2. Con la web local y `?api=real`, reservar un turno de prueba con nombre `=1+1` y teléfono `+54 9 11 5555-0000`. En la planilla, `fecha`, `nombre` y `telefono` tienen que verse tal cual se escribieron.
 3. Cancelarlo con el PIN, comprobar que se completa `fechaCancelacion` y que el turno vuelve a estar libre, y borrar la fila de prueba.
 4. Abrir `<URL_API>?action=configuracion`: tiene que responder `{"ok":true,"data":{"grupoWhatsapp":"..."}}` con el nombre cargado en `GRUPO_WHATSAPP`.

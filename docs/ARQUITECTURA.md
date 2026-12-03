@@ -28,4 +28,4 @@ if (typeof module !== 'undefined') module.exports = { ... };
 
 ## Estado actual
 
-El frontend funciona contra `mock-api.js`. El backend (`apps-script/`) está implementado y `logic.js` tiene tests; falta configurarlo y redesplegarlo (ver [DESARROLLO.md](DESARROLLO.md)) y probarlo contra la planilla real.
+El backend (`apps-script/`) está implementado, desplegado y probado contra la planilla real desde la web en local; `logic.js` tiene tests. En local el frontend usa `mock-api.js` salvo que se abra con `?api=real`.
