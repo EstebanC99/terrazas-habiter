@@ -5,6 +5,7 @@ Todas las respuestas son JSON con `{ ok: boolean, data?, error? }`.
 ## Operaciones
 
 - `GET ?action=listar&desde=YYYY-MM-DD&hasta=YYYY-MM-DD` → reservas activas en el rango, cada una solo con `{ id, fecha, turno, piso, depto }`. Nunca devuelve nombre, apellido ni teléfono.
+- `GET ?action=configuracion` → `{ grupoWhatsapp }`: el nombre del grupo de WhatsApp al que avisar, tomado de la propiedad del script `GRUPO_WHATSAPP` y sin los espacios de los extremos. Es `""` si la propiedad no está cargada. No lee la planilla. El frontend la pide al abrir y no la espera: con `""`, sin respuesta o con `datos_invalidos` (backend sin esta operación) muestra un texto genérico.
 - `POST` con cuerpo `{ action: "reservar", fecha, turno, piso, depto, nombre, apellido, telefono? }` → `{ id }`.
 - `POST` con cuerpo `{ action: "cancelar", id, nombre, apellido }` (quien reservó) o `{ action: "cancelar", id, pin }` (admin) → `{ id }`. Si viene `pin`, se evalúa solo el PIN.
 

@@ -4,8 +4,13 @@
 
 function doGet(e) {
   const { action, desde, hasta } = e.parameter;
-  if (action !== 'listar') return responder(respuestaError('datos_invalidos'));
-  return responder(listar(leerReservas(), { desde, hasta }));
+  if (action === 'listar') return responder(listar(leerReservas(), { desde, hasta }));
+  if (action === 'configuracion') return responder(atenderConfiguracion());
+  return responder(respuestaError('datos_invalidos'));
+}
+
+function atenderConfiguracion() {
+  return configuracion(PropertiesService.getScriptProperties().getProperty('GRUPO_WHATSAPP'));
 }
 
 function doPost(e) {

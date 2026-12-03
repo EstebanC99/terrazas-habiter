@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import logic from '../apps-script/logic.js';
 
-const { listar, reservar, cancelar, leerPedido } = logic;
+const { listar, reservar, cancelar, configuracion, leerPedido } = logic;
 
 const reserva = (cambios = {}) => ({
   fila: 2, id: 'r-1', fecha: '2026-12-10', turno: 'noche', piso: 4, depto: 'B',
@@ -226,6 +226,19 @@ describe('cancelar', () => {
 
   it('deja cancelar un turno de hoy', () => {
     expect(cancelar([guardada({ fecha: '2026-12-10' })], porVecino(), contexto).respuesta.ok).toBe(true);
+  });
+});
+
+describe('configuracion', () => {
+  it('entrega el nombre del grupo de WhatsApp sin los espacios de los extremos', () => {
+    expect(configuracion('  Habitantes del Habiter 4 ')).toEqual({
+      ok: true,
+      data: { grupoWhatsapp: 'Habitantes del Habiter 4' },
+    });
+  });
+
+  it.each([null, undefined, '', '   '])('entrega el grupo vacío si la propiedad es %j', (propiedad) => {
+    expect(configuracion(propiedad)).toEqual({ ok: true, data: { grupoWhatsapp: '' } });
   });
 });
 

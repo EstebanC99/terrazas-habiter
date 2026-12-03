@@ -11,7 +11,7 @@
 
 - Guarda las reservas en `localStorage`.
 - PIN de admin de prueba: `1234`.
-- Para probar estados: `?falla=listar | reservar | cancelar` y `?demora=2000`.
+- Para probar estados: `?falla=listar | reservar | cancelar | configuracion` y `?demora=2000`.
 
 ## Frontend publicado
 
@@ -35,6 +35,7 @@ En **Configuración del proyecto → Propiedades de la secuencia de comandos**:
 | Propiedad | Obligatoria | Valor |
 |---|---|---|
 | `PIN_ADMIN` | Para cancelar como administrador | La palabra o PIN clave. El endpoint es público y no limita intentos: conviene una palabra y no cuatro dígitos. |
+| `GRUPO_WHATSAPP` | No | El nombre del grupo de WhatsApp tal como lo ven los vecinos. La app lo muestra para que sepan cuál elegir al avisar; sin él dice "el grupo de vecinos". Es público. No cargar links de invitación. Cambiarlo no requiere redesplegar. |
 | `SPREADSHEET_ID` | Solo si el script **no** está vinculado a la planilla | El ID de la planilla: la parte de su URL entre `/d/` y `/edit`. |
 
 Un script vinculado es el que se abre desde la planilla con **Extensiones → Apps Script**; usa esa planilla sin configurar nada.
@@ -49,6 +50,7 @@ Un script vinculado es el que se abre desde la planilla con **Extensiones → Ap
 1. Abrir en el navegador `<URL_API>?action=listar&desde=2026-01-01&hasta=2026-12-31`: tiene que responder `{"ok":true,"data":[]}` (o las reservas cargadas).
 2. Con la web local y `?api=real`, reservar un turno de prueba con nombre `=1+1` y teléfono `+54 9 11 5555-0000`. En la planilla, `fecha`, `nombre` y `telefono` tienen que verse tal cual se escribieron.
 3. Cancelarlo con el PIN, comprobar que se completa `fechaCancelacion` y que el turno vuelve a estar libre, y borrar la fila de prueba.
+4. Abrir `<URL_API>?action=configuracion`: tiene que responder `{"ok":true,"data":{"grupoWhatsapp":"..."}}` con el nombre cargado en `GRUPO_WHATSAPP`.
 
 ## Backend desplegado
 

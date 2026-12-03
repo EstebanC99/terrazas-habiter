@@ -96,6 +96,12 @@ function cancelar(reservas, pedido, { ahora, pin }) {
   };
 }
 
+// Datos configurables que necesita el frontend.
+// grupo es la propiedad del script GRUPO_WHATSAPP; vacío si no está cargada.
+function configuracion(grupo) {
+  return respuestaOk({ grupoWhatsapp: String(grupo || '').trim() });
+}
+
 // Cuerpo de un POST. Si no es un objeto JSON, queda vacío (sin action).
 function leerPedido(cuerpo) {
   try {
@@ -106,4 +112,4 @@ function leerPedido(cuerpo) {
   }
 }
 
-if (typeof module !== 'undefined') module.exports = { listar, reservar, cancelar, leerPedido };
+if (typeof module !== 'undefined') module.exports = { listar, reservar, cancelar, configuracion, leerPedido };
